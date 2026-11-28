@@ -1,7 +1,7 @@
 # Software Engineering Assignment
 ## Short Questions and Answers
 
-# Q1. Software Processes
+## Q1. Software Processes
 
 ### (a) What is a software process? Name the four fundamental process activities and three generic software process models. (2 Marks)
 
@@ -38,7 +38,7 @@ A software process is a set of activities used to develop and deliver software.
 
 ---
 
-# Q2. Agile Software Development
+## Q2. Agile Software Development
 
 ### (a) Why did agile methods emerge? State the characteristics  of agile development. (2 Marks)
 
@@ -67,7 +67,7 @@ Scrum is an agile framework that organizes development into short cycles called 
 
 ---
 
-# Q3. Requirements Engineering
+## Q3. Requirements Engineering
 
 ### (a) Define requirements and requirements engineering. (2 Marks)
 
@@ -89,7 +89,7 @@ The main activities are:
 
 ---
 
-# Q4. System Modeling with UML
+## Q4. System Modeling with UML
 
 ### (a) What is a system model? State the four modeling perspectives. (2 Marks)
 
@@ -114,9 +114,9 @@ A system model is an abstract representation of a software system.
 
 ---
 
-# Q5. Architectural Design
+## Q5. Architectural Design
 
-### (a) What is software architecture and why is it important?  (2 Marks)
+### (a) What is software architecture and why is it important? (2 Marks)
 
 **Answer:**
 
@@ -128,7 +128,7 @@ Software architecture describes the structure, components and relationships of a
 3. Encourages software reuse.
 4. Improves maintainability and performance.
 
-### (b) Explain how non-functional requirements influence architectural design.(2 Marks)
+### (b) Explain how non-functional requirements influence architectural design. (2 Marks)
 
 **Answer:**
 
@@ -139,23 +139,25 @@ Non-functional requirements influence architecture in different ways:
 - **Availability:** Uses backup components.
 - **Maintainability:** Uses independent components.
 - **Safety:** Separates critical operations.
-  ## Q6. Object-Oriented Design and Implementation
 
-### (a) What is an object-oriented system? List the activities of object-oriented design . (2 Marks)
+---
+
+## Q6. Object-Oriented Design and Implementation
+
+### (a) What is an object-oriented system? List the activities of object-oriented design. (2 Marks)
 
 **Answer:**
 
 An object-oriented system consists of interacting objects that maintain their own data and provide operations.
 
 **Activities of Object-Oriented Design:**
-
 1. Define system context and interactions.
 2. Design system architecture.
 3. Identify object classes.
 4. Develop design models.
 5. Specify interfaces.
 
-### (b) Using the wilderness weather station example, explain how use case, class, sequence and state models are developed.(2 Marks)
+### (b) Using the wilderness weather station example, explain how use case, class, sequence and state models are developed. (2 Marks)
 
 **Answer:**
 
@@ -182,7 +184,6 @@ The main goals of software testing are to check whether software meets requireme
 - **Defect Testing:** Finds faults and errors in software.
 
 **Verification vs. Validation:**
-
 - **Verification:** Are we building the product right?
 - **Validation:** Are we building the right product?
 
@@ -191,7 +192,6 @@ The main goals of software testing are to check whether software meets requireme
 **Answer:**
 
 **Three stages of testing:**
-
 1. **Development Testing:** Developers test units, components and the complete system.
 2. **Release Testing:** A separate team checks whether software meets requirements.
 3. **User Testing:** Users test software in a real environment.
@@ -207,7 +207,6 @@ The main goals of software testing are to check whether software meets requireme
 Software maintenance means modifying software after delivery to fix errors or meet new requirements.
 
 **Three types of maintenance:**
-
 1. Fault Repairs
 2. Environmental Adaptation
 3. Functionality Addition
@@ -224,14 +223,13 @@ Software maintenance means modifying software after delivery to fix errors or me
 
 ## Q9. Quality Management
 
-### (a) What is software quality? Name some software quality attributes, and state . (2 Marks)
+### (a) What is software quality? Name some software quality attributes, and state. (2 Marks)
 
 **Answer:**
 
 Software quality means how well software meets requirements and user expectations.
 
 **Quality attributes:**
-
 - Reliability
 - Security
 - Safety
@@ -246,7 +244,6 @@ Software quality means how well software meets requirements and user expectation
 **Process-Based Quality:** It improves software quality by defining and improving the development process.
 
 **Software Review Process:**
-
 1. **Pre-review:** Reviewers study documents.
 2. **Review Meeting:** The team identifies errors.
 3. **Post-review:** Identified problems are corrected.
@@ -264,7 +261,6 @@ Configuration Management (CM) is the process of controlling and tracking softwar
 It is needed to manage different software versions and prevent incorrect changes.
 
 **Four main activities:**
-
 1. Version Control
 2. System Building
 3. Change Management
